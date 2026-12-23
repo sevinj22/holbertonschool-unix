@@ -1,2 +1,4 @@
+chmod u+x 0-bring_me_home
+ls -l 0-bring_me_home
 #!/bin/bash
 cd ~
